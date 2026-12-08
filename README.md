@@ -442,7 +442,7 @@ Market and vault addresses are fetched automatically from the config API.
 | 409 | vAMM | Leverage above the maximum |
 | 411 | vAMM | Wrong order size |
 | 426 | vAMM | Leverage below the minimum |
-| 471 | vAMM | Position not ready for close (cooldown) |
+| 429 | vAMM | Order expired |
 | 511 | Position Manager | Position not found |
 | 514 | Position Manager | Order not found |
 | 522 | Position Manager | Position Manager not initialized |

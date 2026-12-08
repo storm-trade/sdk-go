@@ -31,7 +31,7 @@ var v2Networks = map[config.Network]v2NetworkConfig{
 	config.Mainnet: {
 		matcherURL:      matcher.MainnetURL,
 		oracleURL:       oracle.MainnetURL,
-		executorAddress: address.MustParseAddr("UQCefmnNDYymiaYfPrulfl3IVUhKTENdh4xYtu2FIqdfSFTR"),
+		executorAddress: address.MustParseAddr("UQA89bMGO80KSclWLR3vjruZBbHQYCdvZZcTC0uG0rHia4oB"),
 		executorFee:     tlb.MustFromTON("0.015"),
 	},
 }
