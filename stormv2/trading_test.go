@@ -90,7 +90,7 @@ func TestExecutorFeeOnlyOnMainnetOrders(t *testing.T) {
 		if tc.msgs == 2 {
 			var fee tlb.InternalMessage
 			require.NoError(t, tlb.LoadFromCell(&fee, api.sent[0].Body.MustPeekRef(1).MustBeginParse()))
-			require.True(t, fee.DstAddr.Equals(address.MustParseAddr("UQCefmnNDYymiaYfPrulfl3IVUhKTENdh4xYtu2FIqdfSFTR")))
+			require.True(t, fee.DstAddr.Equals(address.MustParseAddr("UQA89bMGO80KSclWLR3vjruZBbHQYCdvZZcTC0uG0rHia4oB")))
 			require.Equal(t, "15000000", fee.Amount.Nano().String())
 		}
 	}
